@@ -549,18 +549,16 @@ server.bind(("127.0.0.1", 6000))
 
 print("UDP Server Started")
 
-while True:
-    data, addr = server.recvfrom(1024)
 
-    print("Client:", data.decode())
-    print("Address:", addr)
+data, addr = server.recvfrom(1024)
 
-    response = "Message received"
+print("Client:", data.decode())print("Address:", addr)
 
-    server.sendto(
+response = "Message received"
+
+server.sendto(
         response.encode(),
-        addr
-    )
+        addr)
 
 ```
 
