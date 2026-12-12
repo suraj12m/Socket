@@ -6,17 +6,17 @@
 
  A socket is one endpoint of a two-way communication channel between two processes.
 
-## A socket is identified by:
+##  1.1 A socket is identified by:
    1. IP Address
    2. Port Number
    3. Transport Protocol
 
-## Client & Server
+## 1.2 Client & Server
  Client: A program that requests a service or resource from a server.
 
  Server: A program that waits for incoming connections and provides services to clients.
 
-## Basic communication process:
+## 1.3 Basic communication process:
    - Server creates a socket.
    - Server binds an IP address and port.
    - Server starts listening.
@@ -26,7 +26,7 @@
    - Both exchange data.
    - Connection is closed.
 
-## Types of Socket Programming
+## 1.4 Types of Socket Programming
 There are two major transport protocols used in socket programming.
 
 1. TCP (Transmission Control Protocol)
@@ -51,7 +51,7 @@ There are two major transport protocols used in socket programming.
     - Datagrams may arrive out of order.
     - No built-in retransmission.
 
-## TCP Three-Way Handshake
+## 1.5 TCP Three-Way Handshake
 Before TCP data communication starts, a connection is established using a three-way handshake.
 
 Three steps:
