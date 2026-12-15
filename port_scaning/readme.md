@@ -35,14 +35,14 @@ Port-Scanner/
 Repo link:- https://github.com/suraj12m/Socket/tree/main/port_scaning
 
 ⚙️ Installation
-1. Clone the repository
-git clone https://github.com/suraj12m/Socket/tree/main/port_scaning.git
+1. Clone the repository:
+   git clone https://github.com/suraj12m/Socket/tree/main/port_scaning.git
 
-2. Navigate to the project directory
-cd Port-Scanner
+3. Navigate to the project directory:
+   cd Port-Scanner
 
-3. Run the program
-python port_scanner.py
+5. Run the program: 
+   python port_scanner.py
 
 💻 Sample Output
 
