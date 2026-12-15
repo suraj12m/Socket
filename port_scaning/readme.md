@@ -32,6 +32,8 @@ Port-Scanner/
 
 └── README.md
 
+Repo link:- https://github.com/suraj12m/Socket/tree/main/port_scaning
+
 ⚙️ Installation
 1. Clone the repository
 git clone https://github.com/suraj12m/Socket/tree/main/port_scaning.git
